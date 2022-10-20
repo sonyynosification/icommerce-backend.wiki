@@ -1,5 +1,7 @@
 # Solutions overview
-Since this is an MVP version, the design is simple. Customers are not required to login and they can actively look for products and even checkout the cart. Customers will interact with backend via a Frontend client.
+Since this is an MVP version, the design is simple. Customers are not required to login and they can actively look for products and even checkout the cart. Customers will interact with backend via a Frontend client.  
+And for simplicity, currently the amount of products in stock are not taken into consideration. We assume that the operator will receive the orders after customers checked out, and will decide to confirm / cancel the order according to the current stock quantity.
+
 ## Search products
 ![image](https://user-images.githubusercontent.com/10216111/197002178-2814b7c9-e9db-4e64-90c9-9beb4dc8432d.png)
 - Customers can search for products using some criterias: name (contains), color, brand, category (must use category ID), price (min and max) ...
@@ -15,7 +17,9 @@ Since this is an MVP version, the design is simple. Customers are not required t
 - When adding an existing product in cart, the total amount will be the sum of existing amount in cart, with the newly added value. 
 
 ## Update products in cart
-- Customers can update number of items in cart, or remove an item from cart
+![image](https://user-images.githubusercontent.com/10216111/197008235-eca69eb3-f2c9-4068-8b0b-17b5bd32f605.png)
+
+- When customers view their shopping cart, they can update number of items per product in cart, or remove an item from cart
 - This API won't allow to add any new items, so any items that don't exist in cart will be disregarded.
 
 ## Checkout
